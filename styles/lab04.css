@@ -39,3 +39,12 @@ table, th, td {
 #headings-title {
     color: red;
 }
+
+.special {
+    color: darkorange;
+    font-weight: bold;
+}
+
+.right-align {
+    text-align: right;
+}
