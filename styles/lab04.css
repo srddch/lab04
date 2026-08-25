@@ -31,3 +31,11 @@ aside, footer {
 table, th, td {
     border: 1px solid black;
 }
+
+#images {
+    text-align: center;
+}
+
+#headings-title {
+    color: red;
+}
