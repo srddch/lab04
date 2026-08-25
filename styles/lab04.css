@@ -63,3 +63,7 @@ nav a:hover {
 ol ul {
     list-style-type: square;
 }
+
+aside:hover {
+    display: none;
+}
